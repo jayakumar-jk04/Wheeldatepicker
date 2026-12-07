@@ -1,1 +1,11 @@
-
+{
+  "name": "cordova-plugin-wheeldatepicker",
+  "version": "1.0.0",
+  "description": "Wheel-style date picker for iOS and Android (OutSystems 11 compatible)",
+  "cordova": {
+    "id": "cordova-plugin-wheeldatepicker",
+    "platforms": ["ios", "android"]
+  },
+  "keywords": ["ecosystem:cordova", "cordova-ios", "cordova-android", "datepicker", "outsystems"],
+  "license": "MIT"
+}
