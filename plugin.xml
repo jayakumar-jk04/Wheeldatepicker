@@ -1,0 +1,42 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin xmlns="http://apache.org/cordova/ns/plugins/1.0"
+        id="cordova-plugin-wheeldatepicker"
+        version="1.0.0">
+
+  <name>WheelDatePicker</name>
+  <description>Wheel-style date picker for iOS (UIDatePicker .wheels) and Android (NumberPickers)</description>
+  <license>MIT</license>
+
+  <engines>
+    <engine name="cordova" version=">=9.0.0"/>
+    <engine name="cordova-android" version=">=10.0.0"/>
+    <engine name="cordova-ios" version=">=6.0.0"/>
+  </engines>
+
+  <js-module src="www/WheelDatePicker.js" name="WheelDatePicker">
+    <clobbers target="cordova.plugins.WheelDatePicker"/>
+  </js-module>
+
+  <!-- iOS -->
+  <platform name="ios">
+    <config-file target="config.xml" parent="/*">
+      <feature name="WheelDatePicker">
+        <param name="ios-package" value="WheelDatePicker"/>
+      </feature>
+    </config-file>
+    <source-file src="src/ios/WheelDatePicker.swift"/>
+    <dependency id="cordova-plugin-add-swift-support" version="2.0.2"/>
+  </platform>
+
+  <!-- Android -->
+  <platform name="android">
+    <config-file target="res/xml/config.xml" parent="/*">
+      <feature name="WheelDatePicker">
+        <param name="android-package" value="com.example.wheeldatepicker.WheelDatePicker"/>
+      </feature>
+    </config-file>
+    <source-file src="src/android/WheelDatePicker.java"
+                 target-dir="src/com/example/wheeldatepicker"/>
+  </platform>
+</plugin>
